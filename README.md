@@ -1,5 +1,5 @@
 # MITRA Home Hub
-
+h
 MITRA is a tablet-first personal home hub for Android and ChromeOS tablets. It combines a full-screen dashboard, real Home Assistant control, on-device photo display, Google mail summaries, voice input, and an optional AI assistant.
 
 The project is designed for a dedicated landscape display such as a Lenovo Duet. It is also a normal React application in a native Android WebView, so the interface can be developed in a browser while privileged actions stay inside the Android app.
